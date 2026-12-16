@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/ShoreSync.csproj" />
+  <Project Path="tests/CoreChecks/CoreChecks.csproj" />
+  <Project Path="tests/AssemblyChecks/AssemblyChecks.csproj" />
+</Solution>

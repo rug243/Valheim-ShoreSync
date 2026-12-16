@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <NoStdLib>true</NoStdLib>
+    <FindDependenciesOfExternallyResolvedReferences>false</FindDependenciesOfExternallyResolvedReferences>
+    <Version>0.3.2</Version>
+    <LangVersion>10.0</LangVersion>
+    <Deterministic>true</Deterministic>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <PathMap Condition="'$(Configuration)' == 'Release'">$(MSBuildProjectDirectory)=/_/src</PathMap>
+    <UseSharedCompilation>false</UseSharedCompilation>
+    <ValheimRoot Condition="'$(ValheimRoot)' == '' and $([MSBuild]::IsOSPlatform('OSX'))">$(HOME)/Library/Application Support/Steam/steamapps/common/Valheim</ValheimRoot>
+    <ManagedDir Condition="$([MSBuild]::IsOSPlatform('OSX'))">$(ValheimRoot)/valheim.app/Contents/Resources/Data/Managed</ManagedDir>
+    <ManagedDir Condition="'$(ManagedDir)' == ''">$(ValheimRoot)/valheim_Data/Managed</ManagedDir>
+    <CoreDir Condition="'$(CoreDir)' == ''">$(ValheimRoot)/BepInEx/core</CoreDir>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(ValheimRoot)' != ''">
+    <Reference Include="$(ManagedDir)/*.dll;$(CoreDir)/BepInEx.dll;$(CoreDir)/0Harmony.dll" Private="false" ExternallyResolved="true" />
+  </ItemGroup>
+  <Target Name="RequireGame" BeforeTargets="ResolveReferences">
+    <Error Condition="!Exists('$(ManagedDir)/assembly_valheim.dll') or !Exists('$(CoreDir)/BepInEx.dll') or !Exists('$(CoreDir)/0Harmony.dll')" Text="Set ValheimRoot and CoreDir to local game and BepInEx core directories." />
+  </Target>
+</Project>
