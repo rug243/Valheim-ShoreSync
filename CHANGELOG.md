@@ -1,5 +1,10 @@
 # ShoreSync changes
 
+## 0.3.3 · Listing update
+
+- Clarified how ShoreSync updates your map and minimap and refreshes local water depth after terraforming.
+- Gameplay, configuration, cache format and dependencies are unchanged from 0.3.2.
+
 ## 0.3.2 · First public beta
 
 - Update LivingMap coastlines as nearby modified terrain loads.

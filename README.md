@@ -1,8 +1,12 @@
 # ShoreSync
 
-**See the coast you built.** Raise a harbour wall, dig a canal or reclaim a beach. ShoreSync measures the ground as you explore and sends the updated shoreline to [LivingMap](https://thunderstore.io/c/valheim/p/j1gA/LivingMap/). It also refreshes local water depth to help reduce incorrect flooding after landscaping.
+**A Valheim mod that keeps your map and local water depth in sync with your changing coastline.**
 
-**Beta 0.3.2** · Client-side · Windows and macOS · No server installation
+When you raise a harbour wall, dig a canal or reclaim a beach, Valheim doesn't automatically update its map to reflect those changes.
+
+ShoreSync measures the ground as you explore and sends the updated shoreline to [LivingMap](https://thunderstore.io/c/valheim/p/j1gA/LivingMap/) for display on your map and minimap. It also refreshes local water depth to help reduce incorrect flooding after terraforming.
+
+**Beta 0.3.3** · Client-side · Windows and macOS · No server installation
 
 ## Install and update
 

@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace ShoreSync;
 
-[BepInPlugin(Id, "ShoreSync", "0.3.2")]
+[BepInPlugin(Id, "ShoreSync", "0.3.3")]
 [BepInDependency(LivingMapId)]
 public sealed class ShoreSyncPlugin : BaseUnityPlugin
 {

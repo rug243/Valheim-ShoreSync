@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace ShoreSync;
 
-[BepInPlugin(Id, "ShoreSync Water", "0.3.2")]
+[BepInPlugin(Id, "ShoreSync Water", "0.3.3")]
 public sealed class WaterRefresh : BaseUnityPlugin
 {
     private const string Id = "rug243.shoresync.water";

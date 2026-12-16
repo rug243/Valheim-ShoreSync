@@ -1,8 +1,8 @@
 {
   "name": "ShoreSync",
-  "version_number": "0.3.2",
+  "version_number": "0.3.3",
   "website_url": "https://github.com/rug243/Valheim-ShoreSync",
-  "description": "See the coast you built. Update LivingMap shorelines as you explore and refresh local water depth to help reduce incorrect flooding after terrain edits.",
+  "description": "Updates your map and minimap to reflect edited coastlines and refreshes local water depth to help reduce incorrect flooding after terraforming.",
   "dependencies": [
     "denikson-BepInExPack_Valheim-5.4.2360",
     "j1gA-LivingMap-0.19.2"
